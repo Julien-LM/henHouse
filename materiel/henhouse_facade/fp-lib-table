@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "henhouse_ipl1")(type "KiCad")(uri "${KIPRJMOD}/henhouse_ipl1.pretty")(options "")(descr "Embases Samtec Mini Mate IPL1"))
+)

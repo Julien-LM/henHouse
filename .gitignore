@@ -1,0 +1,28 @@
+# KiCad : fichiers locaux, caches et sauvegardes
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+~*
+_autosave-*
+*.bak
+*.sch-bak
+# Rapports et fichiers produits par les générateurs
+*.rpt
+*.net
+*.dsn
+*.ses
+materiel/henhouse_outils/generateurs/*_comps.json
+materiel/henhouse_outils/generateurs/route_work/
+materiel/henhouse_outils/generateurs/*.png
+materiel/henhouse_outils/nomenclature/make_bom_avant_*.py
+materiel/henhouse_outils/nomenclature/make_bom_avec_*.py
+# Outils téléchargés et sauvegardes locales (hors dépôt)
+materiel/henhouse_outils/openscad/
+materiel/henhouse_outils/routeur/
+materiel/henhouse_outils/sauvegardes/
+# Python
+__pycache__/
+*.pyc
+# Historique local KiCad
+.history/
