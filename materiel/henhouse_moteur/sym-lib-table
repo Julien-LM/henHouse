@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "henhouse5")(type "KiCad")(uri "${KIPRJMOD}/henhouse5.kicad_sym")(options "")(descr "Symboles HenHouse rev 5 (UC3610N)"))
+)

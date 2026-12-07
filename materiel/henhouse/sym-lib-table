@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "henhouse")(type "KiCad")(uri "${KIPRJMOD}/henhouse.kicad_sym")(options "")(descr "Symboles projet HenHouse (rev 4.1)"))
+  (lib (name "henhouse5")(type "KiCad")(uri "${KIPRJMOD}/henhouse5.kicad_sym")(options "")(descr "Symboles HenHouse rev 5 (PIC18F47Q43, UC3610N)"))
+)
